@@ -12,7 +12,7 @@
   <p>
     <a href="https://faeznz.my.id/" target="_blank" title="Portfolio">
       <!-- Ganti /favicon.ico dengan path logo spesifik di web kamu jika berbeda (misal: /logo.png atau /logo.svg) -->
-      <img src="https://faeznz.my.id/favicon.ico" width="32" height="32" alt="Portfolio" />
+      <img src="https://lh3.googleusercontent.com/a/ACg8ocLbwDSeco_TCDa5BFCUHz0uPDKeqKGHAn7Udxyq0KNuGKNVLgEn=s400-c" width="32" height="32" alt="Portfolio" />
     </a>
       
     <a href="https://linkedin.com/in/zulfanfaizunnajib" target="_blank" title="LinkedIn">
