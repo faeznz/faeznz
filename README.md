@@ -8,22 +8,22 @@
     Based in Yogyakarta, Indonesia 🇮🇩
   </p>
 
-  <!-- Minimalist Social & Contact Links -->
+  <!-- Social & Contact Links -->
   <p>
     <a href="https://faeznz.my.id/" target="_blank" title="Portfolio">
-      <img src="https://cdn.simpleicons.org/vercel/888888" width="26" height="26" alt="Portfolio" />
+      <img src="https://skillicons.dev/icons?i=vercel" width="32" height="32" alt="Portfolio" />
     </a>
-        
+      
     <a href="https://linkedin.com/in/zulfanfaizunnajib" target="_blank" title="LinkedIn">
-      <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="26" height="26" alt="LinkedIn" />
+      <img src="https://skillicons.dev/icons?i=linkedin" width="32" height="32" alt="LinkedIn" />
     </a>
-        
+      
     <a href="https://instagram.com/__faeznz" target="_blank" title="Instagram">
-      <img src="https://cdn.simpleicons.org/instagram/E4405F" width="26" height="26" alt="Instagram" />
+      <img src="https://skillicons.dev/icons?i=instagram" width="32" height="32" alt="Instagram" />
     </a>
-        
+      
     <a href="mailto:faeznz@gmail.com" title="Email">
-      <img src="https://cdn.simpleicons.org/gmail/EA4335" width="26" height="26" alt="Email" />
+      <img src="https://skillicons.dev/icons?i=gmail" width="32" height="32" alt="Email" />
     </a>
   </p>
 
