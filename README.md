@@ -19,7 +19,7 @@
       <img src="https://skillicons.dev/icons?i=linkedin" width="32" height="32" alt="LinkedIn" />
     </a>
       
-    <a href="https://instagram.com/__faeznz" target="_blank" title="Instagram">
+    <a href="https://instagram.com/faeznz.me" target="_blank" title="Instagram">
       <img src="https://skillicons.dev/icons?i=instagram" width="32" height="32" alt="Instagram" />
     </a>
       
